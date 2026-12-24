@@ -79,4 +79,4 @@ LOGIN_REDIRECT_URL = 'dashboard'
 LOGOUT_REDIRECT_URL = 'login'
 
 # Gemini configuration
-GEMINI_API_KEY = 'AIzaSyAC_vsSlrxKfW0gO2bIIHBg0Z0I4s-PZow'
+GEMINI_API_KEY = ''
